@@ -1,0 +1,10 @@
+{
+  "name": "whose-turn",
+  "private": true,
+  "scripts": {
+    "deploy": "uv run pywrangler deploy && wrangler pages deploy --cwd site --branch main"
+  },
+  "devDependencies": {
+    "wrangler": "4.177.0"
+  }
+}

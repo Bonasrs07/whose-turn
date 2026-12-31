@@ -1,0 +1,13 @@
+[project]
+name = "whose-turn"
+version = "1.0.0"
+description = "Demo API that reads sales chats and says who owes the next message"
+requires-python = ">=3.13"
+dependencies = ["fastapi"]
+
+[dependency-groups]
+dev = ["workers-py==1.17.11", "workers-runtime-sdk==1.9.7", "pytest>=9", "httpx>=0.28", "uvicorn>=0.40"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "evals"]
