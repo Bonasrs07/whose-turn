@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Whose Turn, a demo that reads sales chats</title>
+    <meta name="description" content="Demo: for every sales chat, who owes the next message, since when, and which message shows it. All chats are invented." />
+    <meta name="theme-color" content="#0d5540" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="module" src="/page.js"></script>
+  </head>
+  <body>
+    <header>
+      <p class="demo">Demo. The workshop, the customers and the chats are invented.</p>
+      <h1>Whose Turn</h1>
+      <p class="lead">A sales chat goes quiet. Did the customer lose interest, or are they waiting for you? This tells you who has the ball in every chat, since when, and which message shows it.</p>
+    </header>
+
+    <main>
+      <nav id="chats" aria-label="Chats"><p>Loading the chats</p></nav>
+      <section id="table" aria-label="The open chat"></section>
+      <p id="said" role="status"></p>
+    </main>
+
+    <section class="proof" aria-labelledby="why">
+      <div>
+        <h2 id="why">Why not just look at who wrote last?</h2>
+        <p>"Great, thanks" needs no answer. "I'll ask the driver" means the shop still owes one. Either can be the last message of a chat.</p>
+        <p>An AI model reads what each message does. Plain code does the rest: whose turn, since when, and how long in opening hours.</p>
+      </div>
+      <table>
+        <caption>Right about whose turn it is at the end of a chat</caption>
+        <tbody>
+          <tr><th scope="row">Whoever did not write last</th><td><b data-way="whoever did not write last">11</b> of 18</td></tr>
+          <tr><th scope="row">Reading by key words</th><td><b data-way="words">15</b> of 18</td></tr>
+          <tr class="best"><th scope="row">Reading by the model</th><td><b data-way="model">18</b> of 18</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <footer>
+      <p>Built by me with AI coding agents. <a href="https://github.com/Bonasrs07/whose-turn">Code and tests on GitHub</a>. <a href="/api/docs">Try the API</a>.</p>
+    </footer>
+  </body>
+</html>
