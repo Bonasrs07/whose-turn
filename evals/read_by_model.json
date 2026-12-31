@@ -1,0 +1,20 @@
+{
+  "lena": ["hands over", "hands over", "hands over", "promises", "closes"],
+  "omar": ["hands over", "hands over", "hands over"],
+  "priya": ["hands over", "hands over", "hands over", "hands over", "promises"],
+  "tomas": ["hands over", "hands over", "closes"],
+  "grace": ["hands over", "promises", "hands over"],
+  "sven": ["hands over", "hands over"],
+  "mia": ["hands over", "hands over", "hands over", "closes", "closes"],
+  "noah": ["hands over", "hands over", "hands over", "hands over", "hands over"],
+  "ines": ["hands over", "hands over", "closes", "closes"],
+  "jonas": ["hands over", "hands over", "promises", "closes"],
+  "ada": ["hands over", "promises", "closes", "hands over"],
+  "ben": ["hands over", "hands over", "hands over", "hands over", "promises"],
+  "carla": ["hands over", "promises", "hands over"],
+  "dev": ["hands over", "hands over", "closes", "closes"],
+  "elsa": ["hands over", "hands over", "hands over", "closes"],
+  "finn": ["hands over", "hands over", "promises", "hands over", "hands over", "hands over"],
+  "gina": ["hands over", "hands over", "hands over", "hands over", "promises", "closes"],
+  "hugo": ["hands over", "promises", "hands over", "promises", "hands over"]
+}

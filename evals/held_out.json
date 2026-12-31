@@ -1,0 +1,79 @@
+[
+  {
+    "id": "ada", "customer": "Ada Novak", "about": "High chair",
+    "messages": [
+      {"by": "customer", "at": "2026-03-02T09:00", "text": "Do you still make the high chair from your window?", "kind": "hands over"},
+      {"by": "shop", "at": "2026-03-02T09:30", "text": "Good question, I have to look for the template. I'll let you know this week.", "kind": "promises"},
+      {"by": "customer", "at": "2026-03-02T09:31", "text": "No problem at all", "kind": "closes"},
+      {"by": "shop", "at": "2026-03-06T16:10", "text": "Found it! We can make one for 210. Do you want it in beech like the old one?", "kind": "hands over"}
+    ]
+  },
+  {
+    "id": "ben", "customer": "Ben Osei", "about": "Table legs",
+    "messages": [
+      {"by": "customer", "at": "2026-03-03T12:00", "text": "I only need four legs, 71 cm. Do you sell them separately?", "kind": "hands over"},
+      {"by": "shop", "at": "2026-03-03T12:45", "text": "Yes, 38 each in oak.", "kind": "hands over"},
+      {"by": "customer", "at": "2026-03-03T12:50", "text": "Do they come with the plates to screw them on?", "kind": "hands over"},
+      {"by": "shop", "at": "2026-03-03T13:05", "text": "They do, plates and screws are in the box.", "kind": "hands over"},
+      {"by": "customer", "at": "2026-03-03T13:06", "text": "cool, talking to my wife tonight and then I'll order", "kind": "promises"}
+    ]
+  },
+  {
+    "id": "carla", "customer": "Carla Ruiz", "about": "Damaged corner",
+    "messages": [
+      {"by": "customer", "at": "2026-03-09T18:20", "text": "The table arrived with a damaged corner, see picture.", "kind": "hands over"},
+      {"by": "shop", "at": "2026-03-10T09:05", "text": "I'm so sorry about that. We will find out what happened and call you this afternoon.", "kind": "promises"},
+      {"by": "customer", "at": "2026-03-10T17:45", "text": "Nobody called me today.", "kind": "hands over"}
+    ]
+  },
+  {
+    "id": "dev", "customer": "Dev Patel", "about": "Coat rack",
+    "messages": [
+      {"by": "customer", "at": "2026-03-04T10:10", "text": "How deep is the coat rack?", "kind": "hands over"},
+      {"by": "shop", "at": "2026-03-04T10:14", "text": "28 cm at the widest point.", "kind": "hands over"},
+      {"by": "customer", "at": "2026-03-04T10:15", "text": "That fits. Thanks for the quick reply!", "kind": "closes"},
+      {"by": "shop", "at": "2026-03-04T10:16", "text": "Any time", "kind": "closes"}
+    ]
+  },
+  {
+    "id": "elsa", "customer": "Elsa Holm", "about": "Sideboard",
+    "messages": [
+      {"by": "shop", "at": "2026-03-05T11:00", "text": "Hi Elsa, the sideboard is oiled and dry. When can we bring it?", "kind": "hands over"},
+      {"by": "customer", "at": "2026-03-05T11:42", "text": "Any day after 5 pm works for me", "kind": "hands over"},
+      {"by": "shop", "at": "2026-03-05T11:50", "text": "Then Monday the 9th at 5:30?", "kind": "hands over"},
+      {"by": "customer", "at": "2026-03-05T11:55", "text": "Works for me", "kind": "closes"}
+    ]
+  },
+  {
+    "id": "finn", "customer": "Finn Doyle", "about": "Wedding present",
+    "messages": [
+      {"by": "customer", "at": "2026-03-06T15:15", "text": "Can you engrave a name on the cutting board?", "kind": "hands over"},
+      {"by": "shop", "at": "2026-03-06T15:30", "text": "Yes, up to 20 letters for 15. What should it say?", "kind": "hands over"},
+      {"by": "customer", "at": "2026-03-06T15:33", "text": "I'll check the spelling with her sister, one moment", "kind": "promises"},
+      {"by": "customer", "at": "2026-03-06T16:20", "text": "It is Aoife and Mark", "kind": "hands over"},
+      {"by": "shop", "at": "2026-03-06T16:25", "text": "Got it. Shall we wrap it as well?", "kind": "hands over"},
+      {"by": "customer", "at": "2026-03-06T16:26", "text": "Yes please, and I would like to pay now if that is possible", "kind": "hands over"}
+    ]
+  },
+  {
+    "id": "gina", "customer": "Gina Rossi", "about": "Extending table",
+    "messages": [
+      {"by": "customer", "at": "2026-03-03T08:50", "text": "Hello, how much is the extending table in the brochure?", "kind": "hands over"},
+      {"by": "shop", "at": "2026-03-03T09:15", "text": "1,980 in oak, and it seats six to ten.", "kind": "hands over"},
+      {"by": "customer", "at": "2026-03-03T09:40", "text": "Hmm. That is a bit over what I planned.", "kind": "hands over"},
+      {"by": "shop", "at": "2026-03-03T09:55", "text": "In ash it is 1,690, same size and same mechanism.", "kind": "hands over"},
+      {"by": "customer", "at": "2026-03-03T10:05", "text": "Let me sleep on it", "kind": "promises"},
+      {"by": "shop", "at": "2026-03-03T10:06", "text": "Of course, take your time", "kind": "closes"}
+    ]
+  },
+  {
+    "id": "hugo", "customer": "Hugo Brandt", "about": "Workshop visit",
+    "messages": [
+      {"by": "customer", "at": "2026-03-10T12:30", "text": "Could I visit the workshop with my class? 14 children.", "kind": "hands over"},
+      {"by": "shop", "at": "2026-03-10T13:10", "text": "What a nice idea! I need to ask my partner about the insurance.", "kind": "promises"},
+      {"by": "shop", "at": "2026-03-11T09:30", "text": "We would love to have you. Is a Wednesday morning possible?", "kind": "hands over"},
+      {"by": "customer", "at": "2026-03-11T09:55", "text": "I have to look at the timetable, back to you soon", "kind": "promises"},
+      {"by": "customer", "at": "2026-03-11T11:15", "text": "Wednesday 25 at 10 would be ideal", "kind": "hands over"}
+    ]
+  }
+]
