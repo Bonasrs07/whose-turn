@@ -1,0 +1,14 @@
+node_modules/
+.venv/
+.venv-workers/
+python_modules/
+pylock.toml
+__pycache__/
+.pytest_cache/
+.wrangler/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+.dev.vars*
